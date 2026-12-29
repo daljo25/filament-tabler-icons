@@ -1785,6 +1785,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-archive\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 6a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2\" />\n  <path d=\"M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10\" />\n  <path d=\"M10 12l4 0\" />\n</svg>"
     },
     {
+        "name": "archive-box",
+        "kebab": "archive-box",
+        "enum": "ArchiveBox",
+        "full_enum": "TablerIcon::ArchiveBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-archive-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 6a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2\" />\n  <path d=\"M5 8v10c0 1.105 .895 2 2 2h3.028\" />\n  <path d=\"M19 9.591v-1.591\" />\n  <path d=\"M10 12h2.311\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
+    },
+    {
         "name": "archive-f",
         "kebab": "archive-f",
         "enum": "ArchiveF",
@@ -4127,21 +4134,21 @@
         "kebab": "backspace",
         "enum": "Backspace",
         "full_enum": "TablerIcon::Backspace",
-        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-11l-5 -5a1.5 1.5 0 0 1 0 -2l5 -5l11 0\" />\n  <path d=\"M12 10l4 4m0 -4l-4 4\" />\n</svg>"
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-11l-5 -5a1.5 1.5 0 0 1 0 -2l5 -5l11 0\" />\n  <path d=\"M12 10l4 4m0 -4l-4 4\" />\n</svg>"
     },
     {
         "name": "backspace-f",
         "kebab": "backspace-f",
         "enum": "BackspaceF",
         "full_enum": "TablerIcon::BackspaceF",
-        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 5a2 2 0 0 1 1.995 1.85l.005 .15v10a2 2 0 0 1 -1.85 1.995l-.15 .005h-11a1 1 0 0 1 -.608 -.206l-.1 -.087l-5.037 -5.04c-.809 -.904 -.847 -2.25 -.083 -3.23l.12 -.144l5 -5a1 1 0 0 1 .577 -.284l.131 -.009h11zm-7.489 4.14a1 1 0 0 0 -1.301 1.473l.083 .094l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.403 1.403l.094 -.083l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.403 -1.403l-.094 .083l-1.293 1.292l-1.293 -1.292l-.094 -.083l-.102 -.07z\" />\n</svg>"
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 5a2 2 0 0 1 1.995 1.85l.005 .15v10a2 2 0 0 1 -1.85 1.995l-.15 .005h-11a1 1 0 0 1 -.608 -.206l-.1 -.087l-5.037 -5.04c-.809 -.904 -.847 -2.25 -.083 -3.23l.12 -.144l5 -5a1 1 0 0 1 .577 -.284l.131 -.009h11zm-7.489 4.14a1 1 0 0 0 -1.301 1.473l.083 .094l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.403 1.403l.094 -.083l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.403 -1.403l-.094 .083l-1.293 1.292l-1.293 -1.292l-.094 -.083l-.102 -.07z\" />\n</svg>"
     },
     {
         "name": "backspace-filled",
         "kebab": "backspace-filled",
         "enum": "BackspaceFilled",
         "full_enum": "TablerIcon::BackspaceFilled",
-        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 5a2 2 0 0 1 1.995 1.85l.005 .15v10a2 2 0 0 1 -1.85 1.995l-.15 .005h-11a1 1 0 0 1 -.608 -.206l-.1 -.087l-5.037 -5.04c-.809 -.904 -.847 -2.25 -.083 -3.23l.12 -.144l5 -5a1 1 0 0 1 .577 -.284l.131 -.009h11zm-7.489 4.14a1 1 0 0 0 -1.301 1.473l.083 .094l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.403 1.403l.094 -.083l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.403 -1.403l-.094 .083l-1.293 1.292l-1.293 -1.292l-.094 -.083l-.102 -.07z\" />\n</svg>"
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 5a2 2 0 0 1 1.995 1.85l.005 .15v10a2 2 0 0 1 -1.85 1.995l-.15 .005h-11a1 1 0 0 1 -.608 -.206l-.1 -.087l-5.037 -5.04c-.809 -.904 -.847 -2.25 -.083 -3.23l.12 -.144l5 -5a1 1 0 0 1 .577 -.284l.131 -.009h11zm-7.489 4.14a1 1 0 0 0 -1.301 1.473l.083 .094l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.403 1.403l.094 -.083l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.403 -1.403l-.094 .083l-1.293 1.292l-1.293 -1.292l-.094 -.083l-.102 -.07z\" />\n</svg>"
     },
     {
         "name": "badge",
@@ -4905,6 +4912,13 @@
         "enum": "BasketBolt",
         "full_enum": "TablerIcon::BasketBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-basket-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M17 10l-2 -6\" />\n  <path d=\"M7 10l2 -6\" />\n  <path d=\"M13 20h-5.756a3 3 0 0 1 -2.965 -2.544l-1.255 -7.152a2 2 0 0 1 1.977 -2.304h13.999a2 2 0 0 1 1.977 2.304l-.358 2.04\" />\n  <path d=\"M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "basket-box",
+        "kebab": "basket-box",
+        "enum": "BasketBox",
+        "full_enum": "TablerIcon::BasketBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-basket-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M12.284 12.02c-.093 -.013 -.188 -.02 -.284 -.02c-1.105 0 -2 .895 -2 2c0 .341 .085 .662 .236 .943\" />\n  <path d=\"M10.028 20h-2.784c-1.481 0 -2.74 -1.08 -2.965 -2.544l-1.255 -7.152c-.089 -.577 .079 -1.164 .459 -1.606c.38 -.443 .935 -.698 1.518 -.698h13.999c.584 0 1.138 .255 1.518 .698c.38 .443 .548 1.03 .459 1.606l-.009 .051\" />\n  <path d=\"M16.872 9.615l-1.872 -5.615\" />\n  <path d=\"M7 10l2 -6\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "basket-cancel",
@@ -11599,6 +11613,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-building-store\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 21l18 0\" />\n  <path d=\"M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4\" />\n  <path d=\"M5 21l0 -10.15\" />\n  <path d=\"M19 21l0 -10.15\" />\n  <path d=\"M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4\" />\n</svg>"
     },
     {
+        "name": "building-store-box",
+        "kebab": "building-store-box",
+        "enum": "BuildingStoreBox",
+        "full_enum": "TablerIcon::BuildingStoreBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-building-store-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 21h7.219\" />\n  <path d=\"M3 7v1a3 3 0 0 0 6 0v-1\" />\n  <path d=\"M9 8a3 3 0 0 0 6 0v-1\" />\n  <path d=\"M15 8c0 .757 .281 1.449 .744 1.977\" />\n  <path d=\"M20.256 9.978c.463 -.528 .744 -1.22 .744 -1.978v-1h-18l2 -4h14l2 4\" />\n  <path d=\"M5 21l0 -10.15\" />\n  <path d=\"M9 21v-4c0 -.809 .48 -1.506 1.171 -1.821\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
+    },
+    {
         "name": "building-store-pin",
         "kebab": "building-store-pin",
         "enum": "BuildingStorePin",
@@ -11625,6 +11646,13 @@
         "enum": "BuildingWarehouse",
         "full_enum": "TablerIcon::BuildingWarehouse",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-building-warehouse\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 21v-13l9 -4l9 4v13\" />\n  <path d=\"M13 13h4v8h-10v-6h6\" />\n  <path d=\"M13 21v-9a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v3\" />\n</svg>"
+    },
+    {
+        "name": "building-warehouse-box",
+        "kebab": "building-warehouse-box",
+        "enum": "BuildingWarehouseBox",
+        "full_enum": "TablerIcon::BuildingWarehouseBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-building-warehouse-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 21v-13l9 -4l9 4v2.374\" />\n  <path d=\"M10.219 21h-3.219v-6h3.219\" />\n  <path d=\"M12.921 11.61c-.152 -.358 -.507 -.61 -.921 -.61h-2c-.552 0 -1 .448 -1 1v3\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "building-wind-turbine",
@@ -11856,6 +11884,13 @@
         "enum": "CalendarBolt",
         "full_enum": "TablerIcon::CalendarBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-calendar-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M13.5 21h-7.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5\" />\n  <path d=\"M16 3v4\" />\n  <path d=\"M8 3v4\" />\n  <path d=\"M4 11h16\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "calendar-box",
+        "kebab": "calendar-box",
+        "enum": "CalendarBox",
+        "full_enum": "TablerIcon::CalendarBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-calendar-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10.219 21h-4.219c-1.105 0 -2 -.895 -2 -2v-12c0 -1.105 .895 -2 2 -2h12c1.105 0 2 .895 2 2v2.872\" />\n  <path d=\"M16 3v4\" />\n  <path d=\"M8 3v4\" />\n  <path d=\"M4 11h9.949\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "calendar-cancel",
@@ -13748,6 +13783,20 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-bar\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6\" />\n  <path d=\"M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10\" />\n  <path d=\"M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14\" />\n  <path d=\"M4 20h14\" />\n</svg>"
     },
     {
+        "name": "chart-bar-ascending",
+        "kebab": "chart-bar-ascending",
+        "enum": "ChartBarAscending",
+        "full_enum": "TablerIcon::ChartBarAscending",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-bar-ascending\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M6 17v-3\" />\n  <path d=\"M10 17v-6\" />\n  <path d=\"M14 17v-9\" />\n  <path d=\"M18 17v-12\" />\n  <path d=\"M3 21h18\" />\n</svg>"
+    },
+    {
+        "name": "chart-bar-descending",
+        "kebab": "chart-bar-descending",
+        "enum": "ChartBarDescending",
+        "full_enum": "TablerIcon::ChartBarDescending",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-bar-descending\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M6 17v-12\" />\n  <path d=\"M10 17v-9\" />\n  <path d=\"M14 17v-6\" />\n  <path d=\"M18 17v-3\" />\n  <path d=\"M3 21h18\" />\n</svg>"
+    },
+    {
         "name": "chart-bar-off",
         "kebab": "chart-bar-off",
         "enum": "ChartBarOff",
@@ -13760,6 +13809,20 @@
         "enum": "ChartBarPopular",
         "full_enum": "TablerIcon::ChartBarPopular",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-bar-popular\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6\" />\n  <path d=\"M9 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10\" />\n  <path d=\"M15 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14\" />\n  <path d=\"M4 20h14\" />\n</svg>"
+    },
+    {
+        "name": "chart-bar-x-axis",
+        "kebab": "chart-bar-x-axis",
+        "enum": "ChartBarXAxis",
+        "full_enum": "TablerIcon::ChartBarXAxis",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-bar-x-axis\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M6 17v-6\" />\n  <path d=\"M10 17v-12\" />\n  <path d=\"M14 17v-9\" />\n  <path d=\"M18 17v-5\" />\n  <path d=\"M3 21h18\" />\n</svg>"
+    },
+    {
+        "name": "chart-bar-y-axis",
+        "kebab": "chart-bar-y-axis",
+        "enum": "ChartBarYAxis",
+        "full_enum": "TablerIcon::ChartBarYAxis",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-bar-y-axis\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18\" />\n  <path d=\"M7 6h10\" />\n  <path d=\"M7 10h14\" />\n  <path d=\"M7 14h12\" />\n  <path d=\"M7 18h7\" />\n</svg>"
     },
     {
         "name": "chart-bubble",
@@ -14035,6 +14098,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-line\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M4 19l16 0\" />\n  <path d=\"M4 15l4 -6l4 2l4 -5l4 4\" />\n</svg>"
     },
     {
+        "name": "chart-line-dots",
+        "kebab": "chart-line-dots",
+        "enum": "ChartLineDots",
+        "full_enum": "TablerIcon::ChartLineDots",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-line-dots\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18h18\" />\n  <path d=\"M7 15l4 -4l3 3l5 -5\" />\n  <path d=\"M10 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />\n  <path d=\"M18 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />\n</svg>"
+    },
+    {
         "name": "chart-pie",
         "kebab": "chart-pie",
         "enum": "ChartPie",
@@ -14180,6 +14250,27 @@
         "enum": "ChartTreemapFilled",
         "full_enum": "TablerIcon::ChartTreemapFilled",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-chart-treemap\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 6a3 3 0 0 1 3 -3h5v11h-8v-8zm8 10v5h-5a3 3 0 0 1 -3 -3v-2h8zm2 -13h5a3 3 0 0 1 3 3v5h-8v-8zm8 10v2h-4v-2h4zm0 4v1a3 3 0 0 1 -3 3h-1v-4h4zm-6 4h-2v-8h2v8z\" />\n</svg>"
+    },
+    {
+        "name": "chart-trend-down",
+        "kebab": "chart-trend-down",
+        "enum": "ChartTrendDown",
+        "full_enum": "TablerIcon::ChartTrendDown",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-trend-down\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18h18\" />\n  <path d=\"M3 7l4 4l4 -4l8 8\" />\n  <path d=\"M19 10v5h-5\" />\n</svg>"
+    },
+    {
+        "name": "chart-trend-flat",
+        "kebab": "chart-trend-flat",
+        "enum": "ChartTrendFlat",
+        "full_enum": "TablerIcon::ChartTrendFlat",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-trend-flat\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18h18\" />\n  <path d=\"M3 11h16\" />\n  <path d=\"M15 7l4 4l-4 4\" />\n</svg>"
+    },
+    {
+        "name": "chart-trend-up",
+        "kebab": "chart-trend-up",
+        "enum": "ChartTrendUp",
+        "full_enum": "TablerIcon::ChartTrendUp",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-chart-trend-up\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18h18\" />\n  <path d=\"M3 15l4 -4l4 4l8 -8\" />\n  <path d=\"M14 7h5v5\" />\n</svg>"
     },
     {
         "name": "check",
@@ -17346,6 +17437,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-clipboard\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2\" />\n  <path d=\"M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2\" />\n</svg>"
     },
     {
+        "name": "clipboard-chart-line",
+        "kebab": "clipboard-chart-line",
+        "enum": "ClipboardChartLine",
+        "full_enum": "TablerIcon::ClipboardChartLine",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-clipboard-chart-line\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2\" />\n  <path d=\"M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2\" />\n  <path d=\"M8 12.5l2.5 -2.5l2.5 2l3 -3\" />\n  <path d=\"M9 17h6\" />\n</svg>"
+    },
+    {
         "name": "clipboard-check",
         "kebab": "clipboard-check",
         "enum": "ClipboardCheck",
@@ -17610,6 +17708,13 @@
         "enum": "ClockBolt",
         "full_enum": "TablerIcon::ClockBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-clock-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20.984 12.53a9 9 0 1 0 -7.552 8.355\" />\n  <path d=\"M12 7v5l3 3\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "clock-box",
+        "kebab": "clock-box",
+        "enum": "ClockBox",
+        "full_enum": "TablerIcon::ClockBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-clock-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20.835 10.277c-.804 -4.146 -4.454 -7.277 -8.835 -7.277c-4.971 0 -9 4.029 -9 9c0 4.343 3.076 7.968 7.169 8.814\" />\n  <path d=\"M12 7v5l.134 .134\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "clock-cancel",
@@ -18939,14 +19044,14 @@
         "kebab": "command",
         "enum": "Command",
         "full_enum": "TablerIcon::Command",
-        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-command\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M7 9a2 2 0 1 1 2 -2v10a2 2 0 1 1 -2 -2h10a2 2 0 1 1 -2 2v-10a2 2 0 1 1 2 2h-10\" />\n</svg>"
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-command\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M7 9a2 2 0 1 1 2 -2v10a2 2 0 1 1 -2 -2h10a2 2 0 1 1 -2 2v-10a2 2 0 1 1 2 2h-10\" />\n</svg>"
     },
     {
         "name": "command-off",
         "kebab": "command-off",
         "enum": "CommandOff",
         "full_enum": "TablerIcon::CommandOff",
-        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-command-off\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 9v8a2 2 0 1 1 -2 -2h8m3.411 3.417a2 2 0 0 1 -3.411 -1.417v-2m0 -4v-4a2 2 0 1 1 2 2h-4m-4 0h-2a2 2 0 0 1 -1.417 -3.411\" />\n  <path d=\"M3 3l18 18\" />\n</svg>"
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-command-off\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 9v8a2 2 0 1 1 -2 -2h8m3.411 3.417a2 2 0 0 1 -3.411 -1.417v-2m0 -4v-4a2 2 0 1 1 2 2h-4m-4 0h-2a2 2 0 0 1 -1.417 -3.411\" />\n  <path d=\"M3 3l18 18\" />\n</svg>"
     },
     {
         "name": "compass",
@@ -19985,6 +20090,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-crosshair\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M4 8v-2a2 2 0 0 1 2 -2h2\" />\n  <path d=\"M4 16v2a2 2 0 0 0 2 2h2\" />\n  <path d=\"M16 4h2a2 2 0 0 1 2 2v2\" />\n  <path d=\"M16 20h2a2 2 0 0 0 2 -2v-2\" />\n  <path d=\"M9 12l6 0\" />\n  <path d=\"M12 9l0 6\" />\n</svg>"
     },
     {
+        "name": "crosshair-circle",
+        "kebab": "crosshair-circle",
+        "enum": "CrosshairCircle",
+        "full_enum": "TablerIcon::CrosshairCircle",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-crosshair-circle\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 12a7 7 0 1 0 14 0a7 7 0 1 0 -14 0\" />\n  <path d=\"M12 2v5\" />\n  <path d=\"M12 17v5\" />\n  <path d=\"M2 12h5\" />\n  <path d=\"M17 12h5\" />\n</svg>"
+    },
+    {
         "name": "crown",
         "kebab": "crown",
         "enum": "Crown",
@@ -20060,6 +20172,13 @@
         "enum": "Cube3dSphereOff",
         "full_enum": "TablerIcon::Cube3dSphereOff",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-cube-3d-sphere-off\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M6 17.6l-2 -1.1v-2.5\" />\n  <path d=\"M4 10v-2.5l2 -1.1\" />\n  <path d=\"M10 4.1l2 -1.1l2 1.1\" />\n  <path d=\"M18 6.4l2 1.1v2.5\" />\n  <path d=\"M20 14v2\" />\n  <path d=\"M14 19.9l-2 1.1l-2 -1.1\" />\n  <path d=\"M18 8.6l2 -1.1\" />\n  <path d=\"M12 12v2.5\" />\n  <path d=\"M12 18.5v2.5\" />\n  <path d=\"M12 12l-2 -1.12\" />\n  <path d=\"M6 8.6l-2 -1.1\" />\n  <path d=\"M3 3l18 18\" />\n</svg>"
+    },
+    {
+        "name": "cube-glass",
+        "kebab": "cube-glass",
+        "enum": "CubeGlass",
+        "full_enum": "TablerIcon::CubeGlass",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-cube-glass\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M21 16.008v-8.018a1.98 1.98 0 0 0 -1 -1.717l-7 -4.008a2.016 2.016 0 0 0 -2 0l-7 4.008c-.619 .355 -1 1.01 -1 1.718v8.018c0 .709 .381 1.363 1 1.717l7 4.008a2.016 2.016 0 0 0 2 0l7 -4.008c.619 -.355 1 -1.01 1 -1.718\" />\n  <path d=\"M12 22v-10\" />\n  <path d=\"M12 12l8.73 -5.04\" />\n  <path d=\"M3.27 6.96l8.73 5.04\" />\n  <path d=\"M12 8.67h.01\" />\n  <path d=\"M12 5.33h.01\" />\n  <path d=\"M9.09 13.68h.01\" />\n  <path d=\"M6.18 15.36h.01\" />\n  <path d=\"M14.91 13.68h.01\" />\n  <path d=\"M17.82 15.36h.01\" />\n</svg>"
     },
     {
         "name": "cube-off",
@@ -20634,6 +20753,13 @@
         "enum": "CurrencyZloty",
         "full_enum": "TablerIcon::CurrencyZloty",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-currency-zloty\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M12 18h-7l7 -7h-7\" />\n  <path d=\"M17 18v-13\" />\n  <path d=\"M14 14.5l6 -3.5\" />\n</svg>"
+    },
+    {
+        "name": "current-direct",
+        "kebab": "current-direct",
+        "enum": "CurrentDirect",
+        "full_enum": "TablerIcon::CurrentDirect",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-current-direct\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 10h18\" />\n  <path d=\"M3 14h3.333\" />\n  <path d=\"M10.333 14h3.334\" />\n  <path d=\"M17.667 14h3.333\" />\n</svg>"
     },
     {
         "name": "current-location",
@@ -25529,6 +25655,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-file-bitcoin\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14 3v4a1 1 0 0 0 1 1h4\" />\n  <path d=\"M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v2\" />\n  <path d=\"M17 21v-6m2 0v-1.5m0 9v-1.5m-2 -3h3m-1 0h.5a1.5 1.5 0 0 1 0 3h-3.5m3 -3h.5a1.5 1.5 0 0 0 0 -3h-3.5\" />\n</svg>"
     },
     {
+        "name": "file-box",
+        "kebab": "file-box",
+        "enum": "FileBox",
+        "full_enum": "TablerIcon::FileBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-file-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14 3v4a1 1 0 0 0 1 1h4\" />\n  <path d=\"M10.219 21h-3.219c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h7l5 5v1.591\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
+    },
+    {
         "name": "file-broken",
         "kebab": "file-broken",
         "enum": "FileBroken",
@@ -27963,6 +28096,13 @@
         "enum": "FolderBolt",
         "full_enum": "TablerIcon::FolderBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-folder-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M13 19h-8a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3.5\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "folder-box",
+        "kebab": "folder-box",
+        "enum": "FolderBox",
+        "full_enum": "TablerIcon::FolderBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-folder-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10 19h-5c-1.105 0 -2 -.895 -2 -2v-11c0 -1.105 .895 -2 2 -2h4l3 3h7c1.105 0 2 .895 2 2v1.374\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "folder-cancel",
@@ -31409,6 +31549,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-home-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M19 10l-7 -7l-9 9h2v7a2 2 0 0 0 2 2h7.5\" />\n  <path d=\"M9 21v-6a2 2 0 0 1 2 -2h2c.661 0 1.248 .32 1.612 .815\" />\n  <path d=\"M19 14l-2 4h4l-2 4\" />\n</svg>"
     },
     {
+        "name": "home-box",
+        "kebab": "home-box",
+        "enum": "HomeBox",
+        "full_enum": "TablerIcon::HomeBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-home-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 12h-2l9 -9l6.525 6.525\" />\n  <path d=\"M5 12v7c0 1.105 .895 2 2 2h3.219\" />\n  <path d=\"M9 21v-6c0 -1.105 .895 -2 2 -2h.26\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
+    },
+    {
         "name": "home-cancel",
         "kebab": "home-cancel",
         "enum": "HomeCancel",
@@ -32907,6 +33054,90 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M2 8a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2l0 -8\" />\n  <path d=\"M6 10l0 .01\" />\n  <path d=\"M10 10l0 .01\" />\n  <path d=\"M14 10l0 .01\" />\n  <path d=\"M18 10l0 .01\" />\n  <path d=\"M6 14l0 .01\" />\n  <path d=\"M18 14l0 .01\" />\n  <path d=\"M10 14l4 .01\" />\n</svg>"
     },
     {
+        "name": "keyboard-alt",
+        "kebab": "keyboard-alt",
+        "enum": "KeyboardAlt",
+        "full_enum": "TablerIcon::KeyboardAlt",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-alt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14 18h5m0 -12h-5l-5 12h-4\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-backspace",
+        "kebab": "keyboard-backspace",
+        "enum": "KeyboardBackspace",
+        "full_enum": "TablerIcon::KeyboardBackspace",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-11l-5 -5a1.5 1.5 0 0 1 0 -2l5 -5l11 0\" />\n  <path d=\"M12 10l4 4m0 -4l-4 4\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-backspace-f",
+        "kebab": "keyboard-backspace-f",
+        "enum": "KeyboardBackspaceF",
+        "full_enum": "TablerIcon::KeyboardBackspaceF",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 5a2 2 0 0 1 1.995 1.85l.005 .15v10a2 2 0 0 1 -1.85 1.995l-.15 .005h-11a1 1 0 0 1 -.608 -.206l-.1 -.087l-5.037 -5.04c-.809 -.904 -.847 -2.25 -.083 -3.23l.12 -.144l5 -5a1 1 0 0 1 .577 -.284l.131 -.009h11zm-7.489 4.14a1 1 0 0 0 -1.301 1.473l.083 .094l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.403 1.403l.094 -.083l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.403 -1.403l-.094 .083l-1.293 1.292l-1.293 -1.292l-.094 -.083l-.102 -.07z\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-backspace-filled",
+        "kebab": "keyboard-backspace-filled",
+        "enum": "KeyboardBackspaceFilled",
+        "full_enum": "TablerIcon::KeyboardBackspaceFilled",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-backspace\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M20 5a2 2 0 0 1 1.995 1.85l.005 .15v10a2 2 0 0 1 -1.85 1.995l-.15 .005h-11a1 1 0 0 1 -.608 -.206l-.1 -.087l-5.037 -5.04c-.809 -.904 -.847 -2.25 -.083 -3.23l.12 -.144l5 -5a1 1 0 0 1 .577 -.284l.131 -.009h11zm-7.489 4.14a1 1 0 0 0 -1.301 1.473l.083 .094l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.403 1.403l.094 -.083l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.403 -1.403l-.094 .083l-1.293 1.292l-1.293 -1.292l-.094 -.083l-.102 -.07z\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-backspace-right",
+        "kebab": "keyboard-backspace-right",
+        "enum": "KeyboardBackspaceRight",
+        "full_enum": "TablerIcon::KeyboardBackspaceRight",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-backspace-right\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M4 6a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h11l5 -5a1.5 1.5 0 0 0 0 -2l-5 -5l-11 0\" />\n  <path d=\"M12 10l-4 4m0 -4l4 4\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-caps-lock",
+        "kebab": "keyboard-caps-lock",
+        "enum": "KeyboardCapsLock",
+        "full_enum": "TablerIcon::KeyboardCapsLock",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-caps-lock\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 12h-3.586a1 1 0 0 1 -.707 -1.707l6.586 -6.586a1 1 0 0 1 1.414 0l6.586 6.586a1 1 0 0 1 -.707 1.707h-3.586v6h-6v-6\" />\n  <path d=\"M9 21h6\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-caps-lock-f",
+        "kebab": "keyboard-caps-lock-f",
+        "enum": "KeyboardCapsLockF",
+        "full_enum": "TablerIcon::KeyboardCapsLockF",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-caps-lock\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v5a1 1 0 0 0 1 1h6l.117 -.007a1 1 0 0 0 .883 -.993l-.001 -5h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z\" />\n  <path d=\"M15 20a1 1 0 0 1 .117 1.993l-.117 .007h-6a1 1 0 0 1 -.117 -1.993l.117 -.007h6z\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-caps-lock-filled",
+        "kebab": "keyboard-caps-lock-filled",
+        "enum": "KeyboardCapsLockFilled",
+        "full_enum": "TablerIcon::KeyboardCapsLockFilled",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-caps-lock\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v5a1 1 0 0 0 1 1h6l.117 -.007a1 1 0 0 0 .883 -.993l-.001 -5h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z\" />\n  <path d=\"M15 20a1 1 0 0 1 .117 1.993l-.117 .007h-6a1 1 0 0 1 -.117 -1.993l.117 -.007h6z\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-command",
+        "kebab": "keyboard-command",
+        "enum": "KeyboardCommand",
+        "full_enum": "TablerIcon::KeyboardCommand",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-command\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M7 9a2 2 0 1 1 2 -2v10a2 2 0 1 1 -2 -2h10a2 2 0 1 1 -2 2v-10a2 2 0 1 1 2 2h-10\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-command-off",
+        "kebab": "keyboard-command-off",
+        "enum": "KeyboardCommandOff",
+        "full_enum": "TablerIcon::KeyboardCommandOff",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-command-off\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 9v8a2 2 0 1 1 -2 -2h8m3.411 3.417a2 2 0 0 1 -3.411 -1.417v-2m0 -4v-4a2 2 0 1 1 2 2h-4m-4 0h-2a2 2 0 0 1 -1.417 -3.411\" />\n  <path d=\"M3 3l18 18\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-enter",
+        "kebab": "keyboard-enter",
+        "enum": "KeyboardEnter",
+        "full_enum": "TablerIcon::KeyboardEnter",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-enter\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 5h14\" />\n  <path d=\"M6 18l6 -9l6 9\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-escape",
+        "kebab": "keyboard-escape",
+        "enum": "KeyboardEscape",
+        "full_enum": "TablerIcon::KeyboardEscape",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-escape\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14.394 5.422a7 7 0 1 1 -8.972 8.972\" />\n  <path d=\"M6 6l6 6\" />\n  <path d=\"M6 10v-4h4\" />\n</svg>"
+    },
+    {
         "name": "keyboard-f",
         "kebab": "keyboard-f",
         "enum": "KeyboardF",
@@ -32928,11 +33159,46 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-hide\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M2 5a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2l0 -8\" />\n  <path d=\"M6 7l0 .01\" />\n  <path d=\"M10 7l0 .01\" />\n  <path d=\"M14 7l0 .01\" />\n  <path d=\"M18 7l0 .01\" />\n  <path d=\"M6 11l0 .01\" />\n  <path d=\"M18 11l0 .01\" />\n  <path d=\"M10 11l4 0\" />\n  <path d=\"M10 21l2 -2l2 2\" />\n</svg>"
     },
     {
+        "name": "keyboard-keypad-enter",
+        "kebab": "keyboard-keypad-enter",
+        "enum": "KeyboardKeypadEnter",
+        "full_enum": "TablerIcon::KeyboardKeypadEnter",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-keypad-enter\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 11h3\" />\n  <path d=\"M18 11h3\" />\n  <path d=\"M7 17l5 -8l5 8\" />\n</svg>"
+    },
+    {
         "name": "keyboard-off",
         "kebab": "keyboard-off",
         "enum": "KeyboardOff",
         "full_enum": "TablerIcon::KeyboardOff",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-off\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M18 18h-14a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h2m4 0h10a2 2 0 0 1 2 2v8c0 .554 -.226 1.056 -.59 1.418\" />\n  <path d=\"M6 10l0 .01\" />\n  <path d=\"M10 10l0 .01\" />\n  <path d=\"M14 10l0 .01\" />\n  <path d=\"M18 10l0 .01\" />\n  <path d=\"M6 14l0 .01\" />\n  <path d=\"M18 14l0 .01\" />\n  <path d=\"M10 14l4 0\" />\n  <path d=\"M3 3l18 18\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-option",
+        "kebab": "keyboard-option",
+        "enum": "KeyboardOption",
+        "full_enum": "TablerIcon::KeyboardOption",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-option\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14 6h5m0 12h-5l-5 -12h-4\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-shift",
+        "kebab": "keyboard-shift",
+        "enum": "KeyboardShift",
+        "full_enum": "TablerIcon::KeyboardShift",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-shift\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 20v-8h-3.586a1 1 0 0 1 -.707 -1.707l6.586 -6.586a1 1 0 0 1 1.414 0l6.586 6.586a1 1 0 0 1 -.707 1.707h-3.586v8a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-shift-f",
+        "kebab": "keyboard-shift-f",
+        "enum": "KeyboardShiftF",
+        "full_enum": "TablerIcon::KeyboardShiftF",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-shift\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v7a2 2 0 0 0 2 2h4l.15 -.005a2 2 0 0 0 1.85 -1.995l-.001 -7h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z\" />\n</svg>"
+    },
+    {
+        "name": "keyboard-shift-filled",
+        "kebab": "keyboard-shift-filled",
+        "enum": "KeyboardShiftFilled",
+        "full_enum": "TablerIcon::KeyboardShiftFilled",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"currentColor\"\n  class=\"icon icon-tabler icons-tabler-filled icon-tabler-keyboard-shift\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v7a2 2 0 0 0 2 2h4l.15 -.005a2 2 0 0 0 1.85 -1.995l-.001 -7h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z\" />\n</svg>"
     },
     {
         "name": "keyboard-show",
@@ -35112,6 +35378,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-list-numbers\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M11 6h9\" />\n  <path d=\"M11 12h9\" />\n  <path d=\"M12 18h8\" />\n  <path d=\"M4 16a2 2 0 1 1 4 0c0 .591 -.5 1 -1 1.5l-3 2.5h4\" />\n  <path d=\"M6 10v-6l-2 2\" />\n</svg>"
     },
     {
+        "name": "list-numbers-increment",
+        "kebab": "list-numbers-increment",
+        "enum": "ListNumbersIncrement",
+        "full_enum": "TablerIcon::ListNumbersIncrement",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-list-numbers-increment\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M12 6h9\" />\n  <path d=\"M12 12h9\" />\n  <path d=\"M13 18h8\" />\n  <path d=\"M6 10v-6l-2 2\" />\n  <path d=\"M6 14v6\" />\n  <path d=\"M3 17l3 3l3 -3\" />\n</svg>"
+    },
+    {
         "name": "list-search",
         "kebab": "list-search",
         "enum": "ListSearch",
@@ -36412,6 +36685,13 @@
         "enum": "MapPinBolt",
         "full_enum": "TablerIcon::MapPinBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-map-pin-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0\" />\n  <path d=\"M13.414 20.9a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 13.591 -4.629\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "map-pin-box",
+        "kebab": "map-pin-box",
+        "enum": "MapPinBox",
+        "full_enum": "TablerIcon::MapPinBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-map-pin-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14.942 10.411c-.274 -1.375 -1.487 -2.411 -2.942 -2.411c-1.657 0 -3 1.343 -3 3c0 1.214 .721 2.259 1.758 2.731\" />\n  <path d=\"M10.081 20.394l-3.738 -3.737c-3.124 -3.124 -3.124 -8.189 0 -11.314c3.124 -3.124 8.189 -3.124 11.314 0c1.266 1.266 2.019 2.851 2.259 4.497\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "map-pin-cancel",
@@ -39466,6 +39746,20 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-moon-waxing-gibbous\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M12 3a9 9 0 0 1 0 18a3 9 0 0 1 0 -18\" />\n  <path d=\"M7 19.48a9 9 0 0 1 -2.48 -2.48\" />\n  <path d=\"M3.17 13.76a9 9 0 0 1 0 -3.52\" />\n  <path d=\"M4.52 7a9 9 0 0 1 2.48 -2.48\" />\n</svg>"
     },
     {
+        "name": "moonrise",
+        "kebab": "moonrise",
+        "enum": "Moonrise",
+        "full_enum": "TablerIcon::Moonrise",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-moonrise\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10 4c-9 2 -9 13 0 13c2 0 4 -1 5 -3c-6 1 -9 -5 -5 -10\" />\n  <path d=\"M3 21l18 0\" />\n  <path d=\"M18 12v-8l3 3m-6 0l3 -3\" />\n</svg>"
+    },
+    {
+        "name": "moonset",
+        "kebab": "moonset",
+        "enum": "Moonset",
+        "full_enum": "TablerIcon::Moonset",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-moonset\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10 4c-9 2 -9 13 0 13c2 0 4 -1 5 -3c-6 1 -9 -5 -5 -10\" />\n  <path d=\"M3 21l18 0\" />\n  <path d=\"M18 4v8l3 -3m-6 0l3 3\" />\n</svg>"
+    },
+    {
         "name": "moped",
         "kebab": "moped",
         "enum": "Moped",
@@ -41458,7 +41752,7 @@
         "kebab": "option",
         "enum": "Option",
         "full_enum": "TablerIcon::Option",
-        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-option\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14 6h5m0 12h-5l-5 -12h-4\" />\n</svg>"
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-keyboard-option\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14 6h5m0 12h-5l-5 -12h-4\" />\n</svg>"
     },
     {
         "name": "orbit",
@@ -42677,6 +42971,20 @@
         "enum": "PersonMindBody",
         "full_enum": "TablerIcon::PersonMindBody",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-person-mind-body\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M12 7v8.5\" />\n  <path d=\"M12 9.5l-4 3l-2 -1\" />\n  <path d=\"M12 9.5l4 3l2 -1\" />\n  <path d=\"M5 17.5c2 -2.5 12 -2.5 14 0c-2 1.5 -12 1.5 -14 0\" />\n</svg>"
+    },
+    {
+        "name": "person-walk-arrival",
+        "kebab": "person-walk-arrival",
+        "enum": "PersonWalkArrival",
+        "full_enum": "TablerIcon::PersonWalkArrival",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-person-walk-arrival\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18\" />\n  <path d=\"M15 4a1 1 0 1 1 -2 0a1 1 0 1 1 2 0\" />\n  <path d=\"M20 21l-3 -4\" />\n  <path d=\"M11 21l2 -4l3 -3l-1 -6\" />\n  <path d=\"M21 12l-2 -3l-4 -1l-3 3l-3 1\" />\n</svg>"
+    },
+    {
+        "name": "person-walk-departure",
+        "kebab": "person-walk-departure",
+        "enum": "PersonWalkDeparture",
+        "full_enum": "TablerIcon::PersonWalkDeparture",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-person-walk-departure\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 3v18\" />\n  <path d=\"M15 4a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />\n  <path d=\"M10 21l3 -4\" />\n  <path d=\"M19 21l-2 -4l-3 -3l1 -6\" />\n  <path d=\"M9 12l2 -3l4 -1l3 3l3 1\" />\n</svg>"
     },
     {
         "name": "perspective",
@@ -47320,6 +47628,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-scan-cube\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M8.504 9.426l3 -1.714a1 1 0 0 1 .992 0l3 1.714a1 1 0 0 1 .504 .868v3.411a1 1 0 0 1 -.504 .868l-3 1.715a1 1 0 0 1 -.992 0l-3 -1.715a1 1 0 0 1 -.504 -.868v-3.41a1 1 0 0 1 .504 -.869\" />\n  <path d=\"M15.75 9.964l-3.75 2.036\" />\n  <path d=\"M12 12l-3.75 -2.036\" />\n  <path d=\"M12 12v4.071\" />\n  <path d=\"M3 7v-2a2 2 0 0 1 2 -2h2\" />\n  <path d=\"M3 17v2a2 2 0 0 0 2 2h2\" />\n  <path d=\"M17 3h2a2 2 0 0 1 2 2v2\" />\n  <path d=\"M17 21h2a2 2 0 0 0 2 -2v-2\" />\n</svg>"
     },
     {
+        "name": "scan-exclamation",
+        "kebab": "scan-exclamation",
+        "enum": "ScanExclamation",
+        "full_enum": "TablerIcon::ScanExclamation",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-scan-exclamation\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M3 7v-2a2 2 0 0 1 2 -2h2\" />\n  <path d=\"M3 17v2a2 2 0 0 0 2 2h2\" />\n  <path d=\"M17 3h2a2 2 0 0 1 2 2v2\" />\n  <path d=\"M17 21h2a2 2 0 0 0 2 -2v-2\" />\n  <path d=\"M12 8v4\" />\n  <path d=\"M12 16v.01\" />\n</svg>"
+    },
+    {
         "name": "scan-eye",
         "kebab": "scan-eye",
         "enum": "ScanEye",
@@ -48643,6 +48958,13 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M13.539 21h-4.965c-1.481 0 -2.74 -1.08 -2.965 -2.544l-1.255 -8.152c-.089 -.577 .079 -1.164 .459 -1.606c.38 -.443 .934 -.698 1.518 -.698h11.339c.584 0 1.138 .255 1.518 .698c.38 .443 .548 1.03 .459 1.606l-.264 1.713\" />\n  <path d=\"M9 11v-5a3 3 0 0 1 6 0v5\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
     },
     {
+        "name": "shopping-bag-box",
+        "kebab": "shopping-bag-box",
+        "enum": "ShoppingBagBox",
+        "full_enum": "TablerIcon::ShoppingBagBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M10.219 21h-1.645c-1.481 0 -2.74 -1.08 -2.965 -2.544l-1.255 -8.152c-.089 -.577 .079 -1.164 .459 -1.606c.38 -.443 .934 -.698 1.518 -.698h11.339c.584 0 1.138 .255 1.518 .698c.258 .301 .418 .669 .467 1.054\" />\n  <path d=\"M9 11v-5c0 -1.657 1.343 -3 3 -3c1.657 0 3 1.343 3 3v4.377\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
+    },
+    {
         "name": "shopping-bag-cancel",
         "kebab": "shopping-bag-cancel",
         "enum": "ShoppingBagCancel",
@@ -48795,6 +49117,13 @@
         "enum": "ShoppingCartBolt",
         "full_enum": "TablerIcon::ShoppingCartBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-shopping-cart-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M4 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\" />\n  <path d=\"M13.5 17h-7.5v-14h-2\" />\n  <path d=\"M6 5l14 1l-.858 6.004m-2.642 .996h-10.5\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "shopping-cart-box",
+        "kebab": "shopping-cart-box",
+        "enum": "ShoppingCartBox",
+        "full_enum": "TablerIcon::ShoppingCartBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-shopping-cart-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M4 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M10 17h-4v-14h-2\" />\n  <path d=\"M6 5l14 1l-.528 3.698\" />\n  <path d=\"M11.26 13h-5.26\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "shopping-cart-cancel",
@@ -56273,11 +56602,25 @@
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-truck\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M5 17h-2v-11a1 1 0 0 1 1 -1h9v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5\" />\n</svg>"
     },
     {
+        "name": "truck-box",
+        "kebab": "truck-box",
+        "enum": "TruckBox",
+        "full_enum": "TablerIcon::TruckBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-truck-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M5 17h-2v-11c0 -.552 .448 -1 1 -1h9v6.563\" />\n  <path d=\"M9 17h1\" />\n  <path d=\"M13.949 11h-.949\" />\n  <path d=\"M13 6h5l2.437 4.062\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
+    },
+    {
         "name": "truck-delivery",
         "kebab": "truck-delivery",
         "enum": "TruckDelivery",
         "full_enum": "TablerIcon::TruckDelivery",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-truck-delivery\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M5 17h-2v-4m-1 -8h11v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5\" />\n  <path d=\"M3 9l4 0\" />\n</svg>"
+    },
+    {
+        "name": "truck-delivery-box",
+        "kebab": "truck-delivery-box",
+        "enum": "TruckDeliveryBox",
+        "full_enum": "TablerIcon::TruckDeliveryBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-truck-delivery-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />\n  <path d=\"M5 17h-2v-4\" />\n  <path d=\"M2 5h11v6.563\" />\n  <path d=\"M9 17h1\" />\n  <path d=\"M13.949 11h-.949\" />\n  <path d=\"M13 6h5l2.437 4.062\" />\n  <path d=\"M3 9l4 0\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "truck-delivery-pin",
@@ -56565,6 +56908,13 @@
         "enum": "UserBolt",
         "full_enum": "TablerIcon::UserBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-user-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0\" />\n  <path d=\"M6 21v-2a4 4 0 0 1 4 -4h4c.267 0 .529 .026 .781 .076\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "user-box",
+        "kebab": "user-box",
+        "enum": "UserBox",
+        "full_enum": "TablerIcon::UserBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-user-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0\" />\n  <path d=\"M6 21v-2c0 -2.209 1.791 -4 4 -4h.219\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "user-cancel",
@@ -56859,6 +57209,13 @@
         "enum": "UsersBolt",
         "full_enum": "TablerIcon::UsersBolt",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-users-bolt\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" />\n  <path d=\"M3 21v-2c0 -2.209 1.791 -4 4 -4h4c1.181 0 2.243 .512 2.975 1.326\" />\n  <path d=\"M16 3.13a4 4 0 0 1 0 7.75\" />\n  <path d=\"M19 16l-2 3h4l-2 3\" />\n</svg>"
+    },
+    {
+        "name": "users-box",
+        "kebab": "users-box",
+        "enum": "UsersBox",
+        "full_enum": "TablerIcon::UsersBox",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-users-box\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" />\n  <path d=\"M3 21v-2c0 -2.209 1.791 -4 4 -4h3.219\" />\n  <path d=\"M16 3.13c1.77 .453 3.008 2.048 3.008 3.875c0 .933 -.323 1.806 -.875 2.497\" />\n  <path d=\"M14.211 15.752l3.789 2.248l3.79 -2.248\" />\n  <path d=\"M14.796 15.148c-.493 .293 -.796 .832 -.796 1.415v2.877c0 .583 .303 1.123 .797 1.415l2.4 1.424c.497 .295 1.11 .295 1.606 0l2.4 -1.424c.493 -.293 .797 -.832 .797 -1.415v-2.878c0 -.583 -.303 -1.122 -.796 -1.415l-2.4 -1.425c-.464 -.276 -1.032 -.296 -1.514 -.053l-2.494 1.479\" />\n  <path d=\"M18 18v4.5\" />\n</svg>"
     },
     {
         "name": "users-cancel",
@@ -58084,6 +58441,34 @@
         "enum": "Waveform",
         "full_enum": "TablerIcon::Waveform",
         "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-waveform\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M4 10.5v3\" />\n  <path d=\"M8 7v10\" />\n  <path d=\"M12 8v8\" />\n  <path d=\"M16 4v16\" />\n  <path d=\"M20 10v4\" />\n</svg>"
+    },
+    {
+        "name": "waves-3-down",
+        "kebab": "waves-3-down",
+        "enum": "Waves3Down",
+        "full_enum": "TablerIcon::Waves3Down",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-waves-3-down\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M14.828 7.328a4 4 0 0 1 -5.657 0\" />\n  <path d=\"M17.657 10.157a8 8 0 0 1 -11.314 0\" />\n  <path d=\"M20.485 12.985a12 12 0 0 1 -16.971 0\" />\n</svg>"
+    },
+    {
+        "name": "waves-3-left",
+        "kebab": "waves-3-left",
+        "enum": "Waves3Left",
+        "full_enum": "TablerIcon::Waves3Left",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-waves-3-left\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M16.672 14.828a4 4 0 0 1 0 -5.657\" />\n  <path d=\"M13.843 17.657a8 8 0 0 1 0 -11.314\" />\n  <path d=\"M11.015 20.485a12 12 0 0 1 0 -16.971\" />\n</svg>"
+    },
+    {
+        "name": "waves-3-right",
+        "kebab": "waves-3-right",
+        "enum": "Waves3Right",
+        "full_enum": "TablerIcon::Waves3Right",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-waves-3-right\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M7.328 9.172a4 4 0 0 1 0 5.657\" />\n  <path d=\"M10.157 6.343a8 8 0 0 1 0 11.314\" />\n  <path d=\"M12.985 3.515a12 12 0 0 1 0 16.971\" />\n</svg>"
+    },
+    {
+        "name": "waves-3-up",
+        "kebab": "waves-3-up",
+        "enum": "Waves3Up",
+        "full_enum": "TablerIcon::Waves3Up",
+        "svg": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n  class=\"icon icon-tabler icons-tabler-outline icon-tabler-waves-3-up\"\n>\n  <path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\" />\n  <path d=\"M9.172 16.672a4 4 0 0 1 5.657 0\" />\n  <path d=\"M6.343 13.843a8 8 0 0 1 11.314 0\" />\n  <path d=\"M3.515 11.015a12 12 0 0 1 16.971 0\" />\n</svg>"
     },
     {
         "name": "waves-electricity",

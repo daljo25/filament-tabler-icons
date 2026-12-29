@@ -253,6 +253,7 @@ enum TablerIcon: string implements ScalableIcon
     case AppsOff = 'apps-off';
     case ArcheryArrow = 'archery-arrow';
     case Archive = 'archive';
+    case ArchiveBox = 'archive-box';
     case ArchiveF = 'archive-f';
     case ArchiveFilled = 'archive-filled';
     case ArchiveOff = 'archive-off';
@@ -699,6 +700,7 @@ enum TablerIcon: string implements ScalableIcon
     case BaselineDensitySmall = 'baseline-density-small';
     case Basket = 'basket';
     case BasketBolt = 'basket-bolt';
+    case BasketBox = 'basket-box';
     case BasketCancel = 'basket-cancel';
     case BasketCheck = 'basket-check';
     case BasketCode = 'basket-code';
@@ -1655,10 +1657,12 @@ enum TablerIcon: string implements ScalableIcon
     case BuildingStadium = 'building-stadium';
     case BuildingStar = 'building-star';
     case BuildingStore = 'building-store';
+    case BuildingStoreBox = 'building-store-box';
     case BuildingStorePin = 'building-store-pin';
     case BuildingTunnel = 'building-tunnel';
     case BuildingUp = 'building-up';
     case BuildingWarehouse = 'building-warehouse';
+    case BuildingWarehouseBox = 'building-warehouse-box';
     case BuildingWindTurbine = 'building-wind-turbine';
     case BuildingX = 'building-x';
     case Buildings = 'buildings';
@@ -1692,6 +1696,7 @@ enum TablerIcon: string implements ScalableIcon
     case Calendar = 'calendar';
     case CalendarAi = 'calendar-ai';
     case CalendarBolt = 'calendar-bolt';
+    case CalendarBox = 'calendar-box';
     case CalendarCancel = 'calendar-cancel';
     case CalendarCheck = 'calendar-check';
     case CalendarClock = 'calendar-clock';
@@ -1962,8 +1967,12 @@ enum TablerIcon: string implements ScalableIcon
     case ChartArrows = 'chart-arrows';
     case ChartArrowsVertical = 'chart-arrows-vertical';
     case ChartBar = 'chart-bar';
+    case ChartBarAscending = 'chart-bar-ascending';
+    case ChartBarDescending = 'chart-bar-descending';
     case ChartBarOff = 'chart-bar-off';
     case ChartBarPopular = 'chart-bar-popular';
+    case ChartBarXAxis = 'chart-bar-x-axis';
+    case ChartBarYAxis = 'chart-bar-y-axis';
     case ChartBubble = 'chart-bubble';
     case ChartBubbleF = 'chart-bubble-f';
     case ChartBubbleFilled = 'chart-bubble-filled';
@@ -2003,6 +2012,7 @@ enum TablerIcon: string implements ScalableIcon
     case ChartHistogram = 'chart-histogram';
     case ChartInfographic = 'chart-infographic';
     case ChartLine = 'chart-line';
+    case ChartLineDots = 'chart-line-dots';
     case ChartPie = 'chart-pie';
     case ChartPie2 = 'chart-pie-2';
     case ChartPie2F = 'chart-pie-2-f';
@@ -2024,6 +2034,9 @@ enum TablerIcon: string implements ScalableIcon
     case ChartTreemap = 'chart-treemap';
     case ChartTreemapF = 'chart-treemap-f';
     case ChartTreemapFilled = 'chart-treemap-filled';
+    case ChartTrendDown = 'chart-trend-down';
+    case ChartTrendFlat = 'chart-trend-flat';
+    case ChartTrendUp = 'chart-trend-up';
     case Check = 'check';
     case CheckF = 'check-f';
     case CheckFilled = 'check-filled';
@@ -2476,6 +2489,7 @@ enum TablerIcon: string implements ScalableIcon
     case ClickFilled = 'click-filled';
     case CliffJumping = 'cliff-jumping';
     case Clipboard = 'clipboard';
+    case ClipboardChartLine = 'clipboard-chart-line';
     case ClipboardCheck = 'clipboard-check';
     case ClipboardCheckF = 'clipboard-check-f';
     case ClipboardCheckFilled = 'clipboard-check-filled';
@@ -2514,6 +2528,7 @@ enum TablerIcon: string implements ScalableIcon
     case Clock2Filled = 'clock-2-filled';
     case ClockBitcoin = 'clock-bitcoin';
     case ClockBolt = 'clock-bolt';
+    case ClockBox = 'clock-box';
     case ClockCancel = 'clock-cancel';
     case ClockCheck = 'clock-check';
     case ClockCode = 'clock-code';
@@ -2853,6 +2868,7 @@ enum TablerIcon: string implements ScalableIcon
     case CrossFilled = 'cross-filled';
     case CrossOff = 'cross-off';
     case Crosshair = 'crosshair';
+    case CrosshairCircle = 'crosshair-circle';
     case Crown = 'crown';
     case CrownF = 'crown-f';
     case CrownFilled = 'crown-filled';
@@ -2864,6 +2880,7 @@ enum TablerIcon: string implements ScalableIcon
     case Cube = 'cube';
     case Cube3dSphere = 'cube-3d-sphere';
     case Cube3dSphereOff = 'cube-3d-sphere-off';
+    case CubeGlass = 'cube-glass';
     case CubeOff = 'cube-off';
     case CubePlus = 'cube-plus';
     case CubeSend = 'cube-send';
@@ -2946,6 +2963,7 @@ enum TablerIcon: string implements ScalableIcon
     case CurrencyYuan = 'currency-yuan';
     case CurrencyZcash = 'currency-zcash';
     case CurrencyZloty = 'currency-zloty';
+    case CurrentDirect = 'current-direct';
     case CurrentLocation = 'current-location';
     case CurrentLocationF = 'current-location-f';
     case CurrentLocationFilled = 'current-location-filled';
@@ -3645,6 +3663,7 @@ enum TablerIcon: string implements ScalableIcon
     case FileBarcodeF = 'file-barcode-f';
     case FileBarcodeFilled = 'file-barcode-filled';
     case FileBitcoin = 'file-bitcoin';
+    case FileBox = 'file-box';
     case FileBroken = 'file-broken';
     case FileCertificate = 'file-certificate';
     case FileChart = 'file-chart';
@@ -3993,6 +4012,7 @@ enum TablerIcon: string implements ScalableIcon
     case FolderAi = 'folder-ai';
     case FolderArrowRight = 'folder-arrow-right';
     case FolderBolt = 'folder-bolt';
+    case FolderBox = 'folder-box';
     case FolderCancel = 'folder-cancel';
     case FolderCheck = 'folder-check';
     case FolderCode = 'folder-code';
@@ -4485,6 +4505,7 @@ enum TablerIcon: string implements ScalableIcon
     case Home2Filled = 'home-2-filled';
     case HomeBitcoin = 'home-bitcoin';
     case HomeBolt = 'home-bolt';
+    case HomeBox = 'home-box';
     case HomeCancel = 'home-cancel';
     case HomeCheck = 'home-check';
     case HomeCog = 'home-cog';
@@ -4699,10 +4720,27 @@ enum TablerIcon: string implements ScalableIcon
     case KeyFilled = 'key-filled';
     case KeyOff = 'key-off';
     case Keyboard = 'keyboard';
+    case KeyboardAlt = 'keyboard-alt';
+    case KeyboardBackspace = 'keyboard-backspace';
+    case KeyboardBackspaceF = 'keyboard-backspace-f';
+    case KeyboardBackspaceFilled = 'keyboard-backspace-filled';
+    case KeyboardBackspaceRight = 'keyboard-backspace-right';
+    case KeyboardCapsLock = 'keyboard-caps-lock';
+    case KeyboardCapsLockF = 'keyboard-caps-lock-f';
+    case KeyboardCapsLockFilled = 'keyboard-caps-lock-filled';
+    case KeyboardCommand = 'keyboard-command';
+    case KeyboardCommandOff = 'keyboard-command-off';
+    case KeyboardEnter = 'keyboard-enter';
+    case KeyboardEscape = 'keyboard-escape';
     case KeyboardF = 'keyboard-f';
     case KeyboardFilled = 'keyboard-filled';
     case KeyboardHide = 'keyboard-hide';
+    case KeyboardKeypadEnter = 'keyboard-keypad-enter';
     case KeyboardOff = 'keyboard-off';
+    case KeyboardOption = 'keyboard-option';
+    case KeyboardShift = 'keyboard-shift';
+    case KeyboardShiftF = 'keyboard-shift-f';
+    case KeyboardShiftFilled = 'keyboard-shift-filled';
     case KeyboardShow = 'keyboard-show';
     case Keyframe = 'keyframe';
     case KeyframeAlignCenter = 'keyframe-align-center';
@@ -5014,6 +5052,7 @@ enum TablerIcon: string implements ScalableIcon
     case ListFilled = 'list-filled';
     case ListLetters = 'list-letters';
     case ListNumbers = 'list-numbers';
+    case ListNumbersIncrement = 'list-numbers-increment';
     case ListSearch = 'list-search';
     case ListTree = 'list-tree';
     case LivePhoto = 'live-photo';
@@ -5200,6 +5239,7 @@ enum TablerIcon: string implements ScalableIcon
     case MapPin = 'map-pin';
     case MapPin2 = 'map-pin-2';
     case MapPinBolt = 'map-pin-bolt';
+    case MapPinBox = 'map-pin-box';
     case MapPinCancel = 'map-pin-cancel';
     case MapPinCheck = 'map-pin-check';
     case MapPinCode = 'map-pin-code';
@@ -5636,6 +5676,8 @@ enum TablerIcon: string implements ScalableIcon
     case MoonWaningGibbous = 'moon-waning-gibbous';
     case MoonWaxingCrescent = 'moon-waxing-crescent';
     case MoonWaxingGibbous = 'moon-waxing-gibbous';
+    case Moonrise = 'moonrise';
+    case Moonset = 'moonset';
     case Moped = 'moped';
     case Mosque = 'mosque';
     case Motorbike = 'motorbike';
@@ -6095,6 +6137,8 @@ enum TablerIcon: string implements ScalableIcon
     case Percentage90 = 'percentage-90';
     case Perfume = 'perfume';
     case PersonMindBody = 'person-mind-body';
+    case PersonWalkArrival = 'person-walk-arrival';
+    case PersonWalkDeparture = 'person-walk-departure';
     case Perspective = 'perspective';
     case PerspectiveF = 'perspective-f';
     case PerspectiveFilled = 'perspective-filled';
@@ -6758,6 +6802,7 @@ enum TablerIcon: string implements ScalableIcon
     case ScaleOutlineOff = 'scale-outline-off';
     case Scan = 'scan';
     case ScanCube = 'scan-cube';
+    case ScanExclamation = 'scan-exclamation';
     case ScanEye = 'scan-eye';
     case ScanLetterA = 'scan-letter-a';
     case ScanLetterT = 'scan-letter-t';
@@ -6947,6 +6992,7 @@ enum TablerIcon: string implements ScalableIcon
     case ShoeOff = 'shoe-off';
     case ShoppingBag = 'shopping-bag';
     case ShoppingBagBolt = 'shopping-bag-bolt';
+    case ShoppingBagBox = 'shopping-bag-box';
     case ShoppingBagCancel = 'shopping-bag-cancel';
     case ShoppingBagCheck = 'shopping-bag-check';
     case ShoppingBagCode = 'shopping-bag-code';
@@ -6969,6 +7015,7 @@ enum TablerIcon: string implements ScalableIcon
     case ShoppingBagX = 'shopping-bag-x';
     case ShoppingCart = 'shopping-cart';
     case ShoppingCartBolt = 'shopping-cart-bolt';
+    case ShoppingCartBox = 'shopping-cart-box';
     case ShoppingCartCancel = 'shopping-cart-cancel';
     case ShoppingCartCheck = 'shopping-cart-check';
     case ShoppingCartCode = 'shopping-cart-code';
@@ -8037,7 +8084,9 @@ enum TablerIcon: string implements ScalableIcon
     case TrophyOff = 'trophy-off';
     case Trowel = 'trowel';
     case Truck = 'truck';
+    case TruckBox = 'truck-box';
     case TruckDelivery = 'truck-delivery';
+    case TruckDeliveryBox = 'truck-delivery-box';
     case TruckDeliveryPin = 'truck-delivery-pin';
     case TruckF = 'truck-f';
     case TruckFilled = 'truck-filled';
@@ -8079,6 +8128,7 @@ enum TablerIcon: string implements ScalableIcon
     case UserAi = 'user-ai';
     case UserBitcoin = 'user-bitcoin';
     case UserBolt = 'user-bolt';
+    case UserBox = 'user-box';
     case UserCancel = 'user-cancel';
     case UserCheck = 'user-check';
     case UserCircle = 'user-circle';
@@ -8121,6 +8171,7 @@ enum TablerIcon: string implements ScalableIcon
     case Users = 'users';
     case UsersAi = 'users-ai';
     case UsersBolt = 'users-bolt';
+    case UsersBox = 'users-box';
     case UsersCancel = 'users-cancel';
     case UsersCheck = 'users-check';
     case UsersCode = 'users-code';
@@ -8296,6 +8347,10 @@ enum TablerIcon: string implements ScalableIcon
     case WaveSine = 'wave-sine';
     case WaveSquare = 'wave-square';
     case Waveform = 'waveform';
+    case Waves3Down = 'waves-3-down';
+    case Waves3Left = 'waves-3-left';
+    case Waves3Right = 'waves-3-right';
+    case Waves3Up = 'waves-3-up';
     case WavesElectricity = 'waves-electricity';
     case Webhook = 'webhook';
     case WebhookOff = 'webhook-off';
